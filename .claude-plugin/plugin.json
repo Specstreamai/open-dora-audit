@@ -1,0 +1,10 @@
+{
+  "name": "open-dora-audit",
+  "version": "1.0.0",
+  "description": "Free EU DORA fourth party subprocessor and GLEIF LEI audit. Maps the subprocessors behind your ICT vendors, checks every LEI against GLEIF, scores concentration and writes ESA B_05.01 and B_05.02 register CSVs.",
+  "author": { "name": "SpecStream", "url": "https://specstream.ai" },
+  "homepage": "https://specstream.ai/dora-api",
+  "repository": "https://github.com/Specstreamai/open-dora-audit",
+  "license": "MIT",
+  "keywords": ["dora", "eu-dora", "compliance", "tprm", "gleif-lei", "subprocessors", "register-of-information"]
+}

@@ -1,0 +1,460 @@
+{
+ "ok": true,
+ "data": {
+  "regulation": "EU 2024/2956",
+  "templates": [
+   "B_05.01",
+   "B_05.02"
+  ],
+  "submitted_domains": 6,
+  "matched_vendors_count": 5,
+  "unmatched_domains": [
+   "contoso-billing.example"
+  ],
+  "matched_vendors": [
+   {
+    "provider_domain": "northwind-crm.example",
+    "provider_legal_name": "Northwind CRM SAS",
+    "provider_lei": "5299SAMPLE0NORTHW145",
+    "provider_country": "FR",
+    "ultimate_parent_lei": "",
+    "registration_status": "",
+    "subprocessors_count": 3,
+    "subprocessors_with_lei": 3
+   },
+   {
+    "provider_domain": "globex-mail.example",
+    "provider_legal_name": "Globex Mail GmbH",
+    "provider_lei": "5299SAMPLE0GLOBEX132",
+    "provider_country": "DE",
+    "ultimate_parent_lei": "",
+    "registration_status": "",
+    "subprocessors_count": 3,
+    "subprocessors_with_lei": 2
+   },
+   {
+    "provider_domain": "initech-hr.example",
+    "provider_legal_name": "Initech HR BV",
+    "provider_lei": "5299SAMPLE0INITEC140",
+    "provider_country": "NL",
+    "ultimate_parent_lei": "",
+    "registration_status": "",
+    "subprocessors_count": 3,
+    "subprocessors_with_lei": 3
+   },
+   {
+    "provider_domain": "umbrella-analytics.example",
+    "provider_legal_name": "Umbrella Analytics Ltd",
+    "provider_lei": "5299SAMPLE0UMBREL182",
+    "provider_country": "IE",
+    "ultimate_parent_lei": "",
+    "registration_status": "",
+    "subprocessors_count": 3,
+    "subprocessors_with_lei": 3
+   },
+   {
+    "provider_domain": "hooli-support.example",
+    "provider_legal_name": "Hooli Support Inc",
+    "provider_lei": "",
+    "provider_country": "US",
+    "ultimate_parent_lei": "",
+    "registration_status": "",
+    "subprocessors_count": 3,
+    "subprocessors_with_lei": 3
+   }
+  ],
+  "concentration_map": [
+   {
+    "subprocessor_id": "cloudnimbus",
+    "subprocessor_name": "Cloudnimbus Hosting Europe Ltd",
+    "legal_name": "Cloudnimbus Hosting Europe Ltd",
+    "subprocessor_domain": "cloudnimbus.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBUS178",
+    "ultimate_parent_lei": "5299SAMPLE0NIMBGRP46",
+    "country": "IE",
+    "is_critical_ict_provider": true,
+    "vendor_count": 4,
+    "concentration_pct": 80.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "globex-mail.example",
+     "initech-hr.example",
+     "northwind-crm.example",
+     "umbrella-analytics.example"
+    ],
+    "processing_countries": [
+     "IE",
+     "DE"
+    ]
+   },
+   {
+    "subprocessor_id": "nimbusdb",
+    "subprocessor_name": "Nimbus Data Services Ltd",
+    "legal_name": "Nimbus Data Services Ltd",
+    "subprocessor_domain": "nimbusdb.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBDB181",
+    "ultimate_parent_lei": "5299SAMPLE0NIMBGRP46",
+    "country": "IE",
+    "is_critical_ict_provider": false,
+    "vendor_count": 2,
+    "concentration_pct": 40.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "hooli-support.example",
+     "initech-hr.example"
+    ],
+    "processing_countries": [
+     "IE"
+    ]
+   },
+   {
+    "subprocessor_id": "paystream",
+    "subprocessor_name": "Paystream Payments Europe Ltd",
+    "legal_name": "Paystream Payments Europe Ltd",
+    "subprocessor_domain": "paystream.example",
+    "subprocessor_lei": "5299SAMPLE0PAYSTR160",
+    "ultimate_parent_lei": "",
+    "country": "IE",
+    "is_critical_ict_provider": true,
+    "vendor_count": 3,
+    "concentration_pct": 60.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "hooli-support.example",
+     "initech-hr.example",
+     "northwind-crm.example"
+    ],
+    "processing_countries": [
+     "IE",
+     "US"
+    ]
+   },
+   {
+    "subprocessor_id": "logline",
+    "subprocessor_name": "Logline Monitoring Inc",
+    "legal_name": "Logline Monitoring Inc",
+    "subprocessor_domain": "logline.example",
+    "subprocessor_lei": "5299SAMPLE0LOGLIN173",
+    "ultimate_parent_lei": "",
+    "country": "US",
+    "is_critical_ict_provider": true,
+    "vendor_count": 2,
+    "concentration_pct": 40.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "globex-mail.example",
+     "umbrella-analytics.example"
+    ],
+    "processing_countries": [
+     "US"
+    ]
+   },
+   {
+    "subprocessor_id": "mailrelay",
+    "subprocessor_name": "Mailrelay Systems Ltd",
+    "legal_name": "Mailrelay Systems Ltd",
+    "subprocessor_domain": "mailrelay.example",
+    "subprocessor_lei": "5299SAMPLE0MAILRL186",
+    "ultimate_parent_lei": "",
+    "country": "GB",
+    "is_critical_ict_provider": false,
+    "vendor_count": 1,
+    "concentration_pct": 20.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "northwind-crm.example"
+    ],
+    "processing_countries": [
+     "GB"
+    ]
+   },
+   {
+    "subprocessor_id": "ticketly",
+    "subprocessor_name": "Ticketly Oy",
+    "legal_name": "Ticketly Oy",
+    "subprocessor_domain": "ticketly.example",
+    "subprocessor_lei": "5299SAMPLE0TICKET184",
+    "ultimate_parent_lei": "",
+    "country": "FI",
+    "is_critical_ict_provider": false,
+    "vendor_count": 1,
+    "concentration_pct": 20.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "hooli-support.example"
+    ],
+    "processing_countries": [
+     "FI"
+    ]
+   },
+   {
+    "subprocessor_id": "translatr",
+    "subprocessor_name": "Translatr SRL",
+    "legal_name": "Translatr SRL",
+    "subprocessor_domain": "translatr.example",
+    "subprocessor_lei": "",
+    "ultimate_parent_lei": "",
+    "country": "RO",
+    "is_critical_ict_provider": false,
+    "vendor_count": 1,
+    "concentration_pct": 20.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "globex-mail.example"
+    ],
+    "processing_countries": [
+     "RO"
+    ]
+   },
+   {
+    "subprocessor_id": "oddlei",
+    "subprocessor_name": "Oddlei Analytics SA",
+    "legal_name": "Oddlei Analytics SA",
+    "subprocessor_domain": "oddlei.example",
+    "subprocessor_lei": "5299SAMPLE0BADCHK199",
+    "ultimate_parent_lei": "",
+    "country": "LU",
+    "is_critical_ict_provider": false,
+    "vendor_count": 1,
+    "concentration_pct": 20.0,
+    "risk_tier": "",
+    "dependent_vendors": [
+     "umbrella-analytics.example"
+    ],
+    "processing_countries": [
+     "LU"
+    ]
+   }
+  ],
+  "top_shared_fourth_parties": [],
+  "ultimate_parent_concentration": [],
+  "sample_b0502_rows": [
+   {
+    "provider_domain": "northwind-crm.example",
+    "provider_legal_name": "Northwind CRM SAS",
+    "provider_lei": "5299SAMPLE0NORTHW145",
+    "provider_country": "FR",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Cloudnimbus Hosting Europe Ltd",
+    "subprocessor_domain": "cloudnimbus.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBUS178",
+    "processing_countries": "IE;DE",
+    "service_scope": "Cloud hosting",
+    "source_url": "https://northwind-crm.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "northwind-crm.example",
+    "provider_legal_name": "Northwind CRM SAS",
+    "provider_lei": "5299SAMPLE0NORTHW145",
+    "provider_country": "FR",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Paystream Payments Europe Ltd",
+    "subprocessor_domain": "paystream.example",
+    "subprocessor_lei": "5299SAMPLE0PAYSTR160",
+    "processing_countries": "IE;US",
+    "service_scope": "Payment processing",
+    "source_url": "https://northwind-crm.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "northwind-crm.example",
+    "provider_legal_name": "Northwind CRM SAS",
+    "provider_lei": "5299SAMPLE0NORTHW145",
+    "provider_country": "FR",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Mailrelay Systems Ltd",
+    "subprocessor_domain": "mailrelay.example",
+    "subprocessor_lei": "5299SAMPLE0MAILRL186",
+    "processing_countries": "GB",
+    "service_scope": "Transactional email",
+    "source_url": "https://northwind-crm.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "globex-mail.example",
+    "provider_legal_name": "Globex Mail GmbH",
+    "provider_lei": "5299SAMPLE0GLOBEX132",
+    "provider_country": "DE",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Cloudnimbus Hosting Europe Ltd",
+    "subprocessor_domain": "cloudnimbus.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBUS178",
+    "processing_countries": "IE;DE",
+    "service_scope": "Cloud hosting",
+    "source_url": "https://globex-mail.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "globex-mail.example",
+    "provider_legal_name": "Globex Mail GmbH",
+    "provider_lei": "5299SAMPLE0GLOBEX132",
+    "provider_country": "DE",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Logline Monitoring Inc",
+    "subprocessor_domain": "logline.example",
+    "subprocessor_lei": "5299SAMPLE0LOGLIN173",
+    "processing_countries": "US",
+    "service_scope": "Logs and monitoring",
+    "source_url": "https://globex-mail.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "globex-mail.example",
+    "provider_legal_name": "Globex Mail GmbH",
+    "provider_lei": "5299SAMPLE0GLOBEX132",
+    "provider_country": "DE",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Translatr SRL",
+    "subprocessor_domain": "translatr.example",
+    "subprocessor_lei": "",
+    "processing_countries": "RO",
+    "service_scope": "Translation",
+    "source_url": "https://globex-mail.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "initech-hr.example",
+    "provider_legal_name": "Initech HR BV",
+    "provider_lei": "5299SAMPLE0INITEC140",
+    "provider_country": "NL",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Cloudnimbus Hosting Europe Ltd",
+    "subprocessor_domain": "cloudnimbus.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBUS178",
+    "processing_countries": "IE;DE",
+    "service_scope": "Cloud hosting",
+    "source_url": "https://initech-hr.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "initech-hr.example",
+    "provider_legal_name": "Initech HR BV",
+    "provider_lei": "5299SAMPLE0INITEC140",
+    "provider_country": "NL",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Nimbus Data Services Ltd",
+    "subprocessor_domain": "nimbusdb.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBDB181",
+    "processing_countries": "IE",
+    "service_scope": "Managed database",
+    "source_url": "https://initech-hr.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "initech-hr.example",
+    "provider_legal_name": "Initech HR BV",
+    "provider_lei": "5299SAMPLE0INITEC140",
+    "provider_country": "NL",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Paystream Payments Europe Ltd",
+    "subprocessor_domain": "paystream.example",
+    "subprocessor_lei": "5299SAMPLE0PAYSTR160",
+    "processing_countries": "IE;US",
+    "service_scope": "Payment processing",
+    "source_url": "https://initech-hr.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "umbrella-analytics.example",
+    "provider_legal_name": "Umbrella Analytics Ltd",
+    "provider_lei": "5299SAMPLE0UMBREL182",
+    "provider_country": "IE",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Cloudnimbus Hosting Europe Ltd",
+    "subprocessor_domain": "cloudnimbus.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBUS178",
+    "processing_countries": "IE;DE",
+    "service_scope": "Cloud hosting",
+    "source_url": "https://umbrella-analytics.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "umbrella-analytics.example",
+    "provider_legal_name": "Umbrella Analytics Ltd",
+    "provider_lei": "5299SAMPLE0UMBREL182",
+    "provider_country": "IE",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Logline Monitoring Inc",
+    "subprocessor_domain": "logline.example",
+    "subprocessor_lei": "5299SAMPLE0LOGLIN173",
+    "processing_countries": "US",
+    "service_scope": "Logs and monitoring",
+    "source_url": "https://umbrella-analytics.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "umbrella-analytics.example",
+    "provider_legal_name": "Umbrella Analytics Ltd",
+    "provider_lei": "5299SAMPLE0UMBREL182",
+    "provider_country": "IE",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Oddlei Analytics SA",
+    "subprocessor_domain": "oddlei.example",
+    "subprocessor_lei": "5299SAMPLE0BADCHK199",
+    "processing_countries": "LU",
+    "service_scope": "Product analytics",
+    "source_url": "https://umbrella-analytics.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "hooli-support.example",
+    "provider_legal_name": "Hooli Support Inc",
+    "provider_lei": "",
+    "provider_country": "US",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Nimbus Data Services Ltd",
+    "subprocessor_domain": "nimbusdb.example",
+    "subprocessor_lei": "5299SAMPLE0NIMBDB181",
+    "processing_countries": "IE",
+    "service_scope": "Managed database",
+    "source_url": "https://hooli-support.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "hooli-support.example",
+    "provider_legal_name": "Hooli Support Inc",
+    "provider_lei": "",
+    "provider_country": "US",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Paystream Payments Europe Ltd",
+    "subprocessor_domain": "paystream.example",
+    "subprocessor_lei": "5299SAMPLE0PAYSTR160",
+    "processing_countries": "IE;US",
+    "service_scope": "Payment processing",
+    "source_url": "https://hooli-support.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   },
+   {
+    "provider_domain": "hooli-support.example",
+    "provider_legal_name": "Hooli Support Inc",
+    "provider_lei": "",
+    "provider_country": "US",
+    "ultimate_parent_lei": "",
+    "subcontracting_rank": 2,
+    "subprocessor_name": "Ticketly Oy",
+    "subprocessor_domain": "ticketly.example",
+    "subprocessor_lei": "5299SAMPLE0TICKET184",
+    "processing_countries": "FI",
+    "service_scope": "Support desk",
+    "source_url": "https://hooli-support.example/legal/subprocessors",
+    "last_verified_utc": "2026-12-01T00:00:00Z"
+   }
+  ],
+  "note": "Fictional sample data in the shape of POST /v1/public/tools/dora-check."
+ }
+}

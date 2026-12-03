@@ -1,0 +1,21 @@
+{
+  "name": "specstream",
+  "description": "Free open audit skills from SpecStream, the live web data engine",
+  "owner": { "name": "SpecStream", "url": "https://specstream.ai" },
+  "plugins": [
+    {
+      "name": "open-dora-audit",
+      "source": "./",
+      "description": "Free EU DORA fourth party subprocessor and GLEIF LEI audit with ESA register CSV",
+      "license": "MIT",
+      "homepage": "https://github.com/Specstreamai/open-dora-audit"
+    },
+    {
+      "name": "open-backlink-audit",
+      "source": { "source": "github", "repo": "Specstreamai/open-backlink-audit" },
+      "description": "Free domain authority, backlink gap and anchor audit against your competitors",
+      "license": "MIT",
+      "homepage": "https://github.com/Specstreamai/open-backlink-audit"
+    }
+  ]
+}

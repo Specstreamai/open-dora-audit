@@ -1,0 +1,214 @@
+{
+ "data": [
+  {
+   "id": "5299SAMPLE0NIMBUS178",
+   "attributes": {
+    "lei": "5299SAMPLE0NIMBUS178",
+    "entity": {
+     "legalName": {
+      "name": "CLOUDNIMBUS HOSTING EUROPE LIMITED"
+     },
+     "legalAddress": {
+      "country": "IE"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-05-01T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0NIMBGRP46",
+   "attributes": {
+    "lei": "5299SAMPLE0NIMBGRP46",
+    "entity": {
+     "legalName": {
+      "name": "CLOUDNIMBUS GROUP HOLDINGS INC"
+     },
+     "legalAddress": {
+      "country": "US"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-02-11T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0NIMBDB181",
+   "attributes": {
+    "lei": "5299SAMPLE0NIMBDB181",
+    "entity": {
+     "legalName": {
+      "name": "NIMBUS DATA SERVICES LIMITED"
+     },
+     "legalAddress": {
+      "country": "IE"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-08-30T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0PAYSTR160",
+   "attributes": {
+    "lei": "5299SAMPLE0PAYSTR160",
+    "entity": {
+     "legalName": {
+      "name": "PAYSTREAM PAYMENTS EUROPE LIMITED"
+     },
+     "legalAddress": {
+      "country": "IE"
+     },
+     "status": "INACTIVE"
+    },
+    "registration": {
+     "status": "LAPSED",
+     "nextRenewalDate": "2025-10-02T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0LOGLIN173",
+   "attributes": {
+    "lei": "5299SAMPLE0LOGLIN173",
+    "entity": {
+     "legalName": {
+      "name": "LOGLINE MONITORING INC"
+     },
+     "legalAddress": {
+      "country": "US"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-01-12T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0MAILRL186",
+   "attributes": {
+    "lei": "5299SAMPLE0MAILRL186",
+    "entity": {
+     "legalName": {
+      "name": "MAILRELAY SYSTEMS LTD"
+     },
+     "legalAddress": {
+      "country": "GB"
+     },
+     "status": "INACTIVE"
+    },
+    "registration": {
+     "status": "RETIRED",
+     "nextRenewalDate": "2024-06-01T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0TICKET184",
+   "attributes": {
+    "lei": "5299SAMPLE0TICKET184",
+    "entity": {
+     "legalName": {
+      "name": "TICKETLY OY"
+     },
+     "legalAddress": {
+      "country": "FI"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-09-09T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0NORTHW145",
+   "attributes": {
+    "lei": "5299SAMPLE0NORTHW145",
+    "entity": {
+     "legalName": {
+      "name": "NORTHWIND CRM SAS"
+     },
+     "legalAddress": {
+      "country": "FR"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-04-04T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0GLOBEX132",
+   "attributes": {
+    "lei": "5299SAMPLE0GLOBEX132",
+    "entity": {
+     "legalName": {
+      "name": "GLOBEX MAIL GMBH"
+     },
+     "legalAddress": {
+      "country": "DE"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-03-03T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0INITEC140",
+   "attributes": {
+    "lei": "5299SAMPLE0INITEC140",
+    "entity": {
+     "legalName": {
+      "name": "INITECH HR B.V."
+     },
+     "legalAddress": {
+      "country": "NL"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2027-06-06T00:00:00Z"
+    }
+   }
+  },
+  {
+   "id": "5299SAMPLE0UMBREL182",
+   "attributes": {
+    "lei": "5299SAMPLE0UMBREL182",
+    "entity": {
+     "legalName": {
+      "name": "UMBRELLA ANALYTICS LIMITED"
+     },
+     "legalAddress": {
+      "country": "IE"
+     },
+     "status": "ACTIVE"
+    },
+    "registration": {
+     "status": "ISSUED",
+     "nextRenewalDate": "2026-12-20T00:00:00Z"
+    }
+   }
+  }
+ ],
+ "note": "Fictional sample records in the shape of api.gleif.org/api/v1/lei-records."
+}
